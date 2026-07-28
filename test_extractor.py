@@ -27,6 +27,7 @@ def main():
         sequence = extractor.extract_gene_sequence(gene)
 
         print(f"Gene ID : {gene.gene_id}")
+        print(f"Strand  : {gene.strand}")
         print(f"Length  : {len(sequence)} bp")
         print(f"Sequence: {sequence}")
         print("-" * 50)
