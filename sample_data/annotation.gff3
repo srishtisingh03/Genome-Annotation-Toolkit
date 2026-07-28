@@ -1,4 +1,4 @@
 ##gff-version 3
-Chr1	TAIR	gene	3631	5899	.	+	.	ID=AT1G01010;Name=NAC001
-Chr1	TAIR	gene	6788	9130	.	-	.	ID=AT1G01020;Name=NAC002
-Chr2	TAIR	gene	11100	13000	.	+	.	ID=AT2G01030;Name=ABC123
+Chr1	Test	gene	5	25	.	+	.	ID=AT1G01010;Name=NAC001
+Chr1	Test	gene	30	60	.	-	.	ID=AT1G01020;Name=NAC002
+Chr2	Test	gene	10	40	.	+	.	ID=AT2G01030;Name=ABC123
