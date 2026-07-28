@@ -25,6 +25,17 @@ def main():
     print(f"Chromosomes       : {stats.chromosome_count()}")
     print(f"Average length    : {stats.average_gene_length():.2f} bp")
 
+    longest = stats.longest_gene()
+    shortest = stats.shortest_gene()
+
+    print(f"Longest gene      : {longest.gene_id} ({longest.length} bp)")
+    print(f"Shortest gene     : {shortest.gene_id} ({shortest.length} bp)")
+
+    print("\nGenes per chromosome")
+
+    for chromosome, count in stats.genes_per_chromosome().items():
+        print(f"{chromosome:<10} : {count}")
+
     print("\nGene Details")
     print("=" * 40)
 
