@@ -3,6 +3,7 @@ Test script for the Genome Annotation Toolkit parser.
 """
 
 from genome_toolkit.parser import GFFParser
+from genome_toolkit.statistics import GenomeStatistics
 
 
 def main():
@@ -12,8 +13,20 @@ def main():
     # Parse the GFF3 file
     genes = parser.parse()
 
-    # Print summary
-    print(f"\nTotal genes parsed: {len(genes)}\n")
+    # Create statistics object
+    stats = GenomeStatistics(genes)
+
+    # Print statistics
+    print("=" * 40)
+    print("Genome Statistics")
+    print("=" * 40)
+
+    print(f"Total genes       : {stats.total_genes()}")
+    print(f"Chromosomes       : {stats.chromosome_count()}")
+    print(f"Average length    : {stats.average_gene_length():.2f} bp")
+
+    print("\nGene Details")
+    print("=" * 40)
 
     # Print details of each gene
     for gene in genes:
