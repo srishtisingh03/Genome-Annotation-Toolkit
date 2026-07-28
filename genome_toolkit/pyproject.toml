@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genome-annotation-toolkit"
+version = "0.1.0"
+description = "A modular bioinformatics toolkit for genome annotation analysis."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    {name = "Srishti Singh"}
+]
+
+dependencies = [
+    "biopython>=1.85",
+    "typer>=0.16.0",
+]
+
+[project.scripts]
+genome-toolkit = "genome_toolkit.cli:app"
+
+[tool.setuptools]
+packages = ["genome_toolkit"]

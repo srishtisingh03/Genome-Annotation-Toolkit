@@ -1,0 +1,2 @@
+biopython>=1.85
+typer>=0.16.0
